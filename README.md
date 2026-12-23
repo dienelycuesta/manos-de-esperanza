@@ -2,7 +2,7 @@
 
 Página de donaciones de demostración, hecha durante mi pasantía con HTML, CSS y JavaScript, sin librerías.
 
-**[Ver la página](https://dienelycuesta.github.io/Proyeto_Pasantia/)**
+**[Ver la página](https://dienelycuesta.github.io/manos-de-esperanza/)**
 
 ![Portada](docs/inicio.jpg)
 
