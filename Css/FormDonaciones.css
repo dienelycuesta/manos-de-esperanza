@@ -1,116 +1,78 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
-}
+.volver { display: inline-block; margin-bottom: 14px; color: var(--azul); font-weight: 600; text-decoration: none; }
+.volver:hover { text-decoration: underline; }
 
-.container {
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   min-height: 100vh;
-   background: #ffffffa6;
-   padding: 25px; 
-}
-
-.container form{
-    width: 700px;
-    padding: 30px;
-    background: #f3f3f3f3;
-    border-radius: 10px;
-}
-
-form .row{
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.row .column{
-    flex: 1 1 250px;
-}
-
-.column .title{
-    font-size: 20px;
-    color: #333;
-    text-transform: uppercase;
-    margin-bottom: 5px;
-}
-
-.column .input-box{
-    margin: 15px 0;
-}
-.input-box span{
-    display: block;
-    margin-bottom: 10px;
-}
-
-.input-box input{
-    width: 100%;
-    padding: 10px 15px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.input-box select {
-    width: 100%;
-    padding: 10px 15px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.column .flex {
-    display: flex;
-    gap: 15px;
-}
-
-.flex .input-box{
-    margin-top: 5px;
-}
-
-
-form .btn{
-    width: 100%;
-    padding: 12px;
-    background:#017db6;
-    border: none;
-    outline: none;
-    border-radius: 6px;
-    font-size: 17px;
-    color: #fff;
-    margin-top: 5px;
+#datosPrueba {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--azul);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
     cursor: pointer;
-    transition: .5s;
-}
-form .btn:hover{
-    background-color:#0172a7;
 }
 
-.btn-volver{
-    width: 100%;
-    padding: 12px;
-    background:#017db6;
-    border: none;
-    outline: none;
-    border-radius: 6px;
-    font-size: 17px;
-    color: #fff;
-    margin-top: 5px;
+fieldset { min-width: 0; margin-top: 28px; border: 0; }
+legend { font-size: 1.15rem; font-weight: 700; }
+
+.opciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+
+.opciones button {
+    padding: 13px 6px;
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
     cursor: pointer;
-    transition: .5s;
-    text-decoration: none; 
-    display: inline-block;
-}
-form .btn-volver:hover{
-    background-color:#0172a7;
-    text-decoration: none; 
 }
 
-.input-box img {
-    height: 34px;
-    margin-top: 5px;
-    filter: drop-shadow(0 0 1px #000);
+.opciones button:hover { border-color: var(--azul); }
+.opciones button[aria-pressed="true"] { border-color: var(--azul); background: #e3eff6; color: var(--azul-oscuro); }
+
+.columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.tres { display: grid; grid-template-columns: 1.4fr 1.1fr 1fr; gap: 0 10px; }
+
+.campo { min-width: 0; margin-top: 14px; }
+.campo label { display: block; margin-bottom: 5px; font-size: .95rem; }
+
+.campo input, .campo select {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #8696a3;
+    border-radius: 8px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+}
+
+.campo select:disabled { background: #f1f4f6; color: var(--suave); }
+.campo input::placeholder { color: #788793; }
+.campo [aria-invalid="true"] { border-color: var(--error); background: #fff7f6; }
+.campo .error { display: block; margin-top: 4px; font-size: .88rem; color: var(--error); }
+
+.tarjetas { display: block; height: 32px; margin-top: 12px; }
+
+.resumen { min-height: 1.5em; margin-top: 20px; color: var(--error); font-weight: 600; }
+.boton.ancho { width: 100%; margin-top: 6px; }
+
+.gracias { padding-block: 30px; text-align: center; outline: 0; }
+.gracias p { margin-block: 12px 24px; }
+.marca {
+    display: grid;
+    place-items: center;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #1c7c4a;
+    color: #fff;
+    font-size: 2rem;
+}
+
+@media (max-width: 640px) {
+    .columnas { grid-template-columns: 1fr; }
+    .opciones { grid-template-columns: 1fr 1fr; }
 }

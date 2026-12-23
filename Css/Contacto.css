@@ -1,50 +1,8 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f8f9fa;
-}
-
-.container {
-    max-width: 600px;
-    margin: 50px auto;
-    padding: 30px;
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-    text-align: center;
-}
-
-h1 {
-    color: #333;
-    margin-bottom: 20px;
-}
-
-p {
-    color: #666;
-    margin-bottom: 15px;
-}
-
-.contact-info {
-    margin-top: 30px;
-}
-
-.contact-info p {
-    margin: 10px 0;
-    color: #333;
-}
-
-.contact-info i {
-    margin-right: 10px;
-    color: #007bff;
-}
-
-.contact-info a {
-    color: #007bff;
-    text-decoration: none;
-    transition: color 0.3s;
-}
-
-.contact-info a:hover {
-    color: #0056b3;
-}
+.contacto { max-width: 560px; margin-top: clamp(32px, 12vh, 120px); }
+.contacto > p { margin-top: 8px; color: var(--suave); }
+.contacto dl { margin-block: 24px; }
+.contacto dl div { padding-block: 12px; border-top: 1px solid var(--linea); }
+.contacto dt { font-size: .9rem; color: var(--suave); }
+.contacto dd { font-size: 1.08rem; font-weight: 600; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; }
+.contacto .aviso { margin-top: 24px; color: var(--texto); }
