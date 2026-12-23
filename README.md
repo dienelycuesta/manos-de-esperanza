@@ -21,3 +21,7 @@ Página de donaciones de demostración, hecha durante mi pasantía con HTML, CSS
 Abra `index.html` en el navegador, vaya a **Donar** y toque **Llenar con datos de prueba**.
 
 La organización es ficticia. Los datos no se envían ni se guardan, y no se cobra nada.
+
+## Autoría
+
+Hecho por [Dienely Cuesta](https://github.com/dienelycuesta).

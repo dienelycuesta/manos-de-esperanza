@@ -56,3 +56,5 @@
 @media (min-width: 800px) {
     .cubierta .cubierta__imagen-fondo { transform: scaleX(-1); opacity: .55; }
 }
+
+.aviso-pie a { color: inherit; }
